@@ -1,0 +1,6 @@
+{
+  "name": "CypherMessenger",
+  "description": "Secure Local & E2E Encrypted Messenger with P2P Chat and Standalone Backend Code",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

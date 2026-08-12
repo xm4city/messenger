@@ -1,0 +1,34 @@
+# ===== IntelliJ / Android Studio =====
+*.iml
+.idea/
+.DS_Store
+/captures
+.externalNativeBuild
+.cxx
+
+# ===== Gradle =====
+.gradle/
+build/
+**/build/
+.kotlin/
+
+# ===== Local & machine-specific =====
+/local.properties
+local.properties
+
+# ===== Secrets & credentials =====
+.env
+.env.local
+*.jks
+*.keystore
+debug.keystore
+my-upload-key.jks
+google-services.json
+app/google-services.json
+
+# ===== AI Studio helper artifacts =====
+.aistudio/
+
+# ===== Misc logs =====
+*.log
+npm-debug.log*
