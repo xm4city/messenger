@@ -111,7 +111,17 @@ app/src/main/java/com/example/
 
 ---
 
+## 🌐 GitHub Pages Preview
+
+A hosted preview site lives in [`docs/`](docs/) and is served on **GitHub Pages**
+free of charge. A **GitHub Actions** workflow automatically builds the APK and
+publishes it to **Releases** whenever you push a version tag. Install the APK
+straight from Releases.
+
+> Note: GitHub is **not a VPS** — it cannot keep the WebSocket server running
+> around the clock. The Pages site is a static preview; the APK is built and
+> attached via Actions.
+
 ## 📄 License
 
-This project is provided as-is. Add a license file (e.g. MIT) before publishing
-if you intend to share it broadly.
+Released under the [MIT License](LICENSE). Copyright (c) 2026 Ehsan.

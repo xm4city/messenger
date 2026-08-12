@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CypherMessenger — پیام‌رسان رمزنگاری‌شده</title>
+  <style>
+    :root {
+      --bg: #0b0f1a; --card: #141a2b; --acc: #00e5a0;
+      --acc2: #00b0ff; --txt: #e8ecf5; --muted: #93a0b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, 'Segoe UI', Tahoma, sans-serif;
+      background: radial-gradient(1200px 600px at 80% -10%, #123, transparent), var(--bg);
+      color: var(--txt); min-height: 100vh; line-height: 1.7;
+    }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 56px 24px 80px; }
+    header { text-align: center; margin-bottom: 40px; }
+    .logo { width: 96px; height: 96px; border-radius: 24px; object-fit: cover;
+      box-shadow: 0 0 40px rgba(0,229,160,.45); margin-bottom: 20px; }
+    h1 { font-size: 2.4rem; letter-spacing: .5px; }
+    .tagline { color: var(--muted); margin-top: 8px; font-size: 1.1rem; }
+    .btns { margin-top: 26px; display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .btn { text-decoration: none; padding: 13px 24px; border-radius: 12px; font-weight: 600;
+      color: #04121a; transition: transform .15s, box-shadow .15s; }
+    .btn.primary { background: linear-gradient(90deg,var(--acc),var(--acc2)); }
+    .btn.ghost { background: transparent; border: 1px solid var(--acc); color: var(--acc); }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,229,160,.35); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(240px,1fr)); gap: 18px; margin: 40px 0; }
+    .card { background: var(--card); border: 1px solid #24304a; border-radius: 16px; padding: 22px; }
+    .card h3 { color: var(--acc); margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: .95rem; }
+    h2 { margin: 36px 0 14px; border-bottom: 1px solid #24304a; padding-bottom: 8px; color: var(--acc2); }
+    code, .code {
+      background: #0d1424; border: 1px solid #24304a; border-radius: 10px;
+      padding: 4px 8px; font-family: ui-monospace, monospace; font-size: .9rem; color: #9fe8ff;
+    }
+    pre.code { padding: 18px; overflow-x: auto; line-height: 1.6; }
+    .muted { color: var(--muted); }
+    footer { text-align: center; margin-top: 60px; color: var(--muted); font-size: .85rem; }
+    .pill { display:inline-block; background:#14233a; border:1px solid #24304a; border-radius:999px;
+      padding:4px 14px; margin:4px 6px 0 0; font-size:.85rem; color:#bfe8ff; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <img class="logo" src="icon.jpg" alt="CypherMessenger" />
+      <h1>🔐 CypherMessenger</h1>
+      <p class="tagline">پیام‌رسان امن و رمزنگاری‌شده سر‌تاسر (E2E) برای اندروید</p>
+      <div class="btns">
+        <a class="btn primary" href="#download">📦 دریافت APK</a>
+        <a class="btn ghost" href="https://github.com/ehsanace86/CypherMessenger" target="_blank" rel="noopener">مشاهده سورس کد</a>
+      </div>
+    </header>
+
+    <div class="grid">
+      <div class="card"><h3>🔒 رمزنگاری سر‌تاسر</h3><p>همه پیام‌ها با AES-256-GCM قبل از خروج از دستگاه رمز می‌شوند.</p></div>
+      <div class="card"><h3>🏠 چت محلی P2P</h3><p>ارتباط مستقیم روی شبکه Wi-Fi محلی، کاملاً آفلاین و بدون اینترنت.</p></div>
+      <div class="card"><h3>🕵️ حریم خصوصی</h3><p>قفل PIN، پیام‌های خودتخریب‌شونده و پاک‌سازی اضطراری (Panic Wipe).</p></div>
+      <div class="card"><h3>🗄️ ذخیره محلی</h3><p>چت‌ها و مخاطبین فقط روی خود دستگاه با دیتابیس Room ذخیره می‌شوند.</p></div>
+    </div>
+
+    <h2>🖥️ پیش‌نمایش روی سرورهای گیت‌هاب</h2>
+    <p>این صفحه یک <b>پیش‌نمایش استاتیک</b> است که روی <b>GitHub Pages</b> (سرورهای گیت‌هاب) میزبانی می‌شود.
+    گیت‌هاب یک سرور مجازی (VPS) نیست و نمی‌تواند سرور واقع‌وقت WebSocket را همیشه روشن نگه دارد؛
+    اما خروجی قابل نصب و سورس‌کامل پروژه به‌صورت عمومی در دسترس است.</p>
+
+    <h2 id="download">📦 دانلود و نصب</h2>
+    <p>هر بار نسخه جدیدی منتشر کنید، فایل APK به‌صورت خودکار از طریق <b>GitHub Actions</b> ساخته و در بخش
+    <b>Releases</b> قرار می‌گیرد. از آنجا می‌توانید فایل را دانلود و روی گوشی نصب کنید.
+    (در گوشی، نصب از منابع ناشناس باید فعال باشد.)</p>
+    <p style="margin-top:14px">لینک مستقیم Releases:
+      <span class="code">https://github.com/ehsanace86/CypherMessenger/releases</span>
+    </p>
+
+    <h2>⚙️ ساخت از سورس</h2>
+    <pre class="code">git clone https://github.com/ehsanace86/CypherMessenger.git
+cd CypherMessenger
+./gradlew assembleDebug     # APK خروجی در app/build/outputs/apk/debug/</pre>
+
+    <p style="margin-top:22px"><b>وضعیت CI:</b>
+      <a href="https://github.com/ehsanace86/CypherMessenger/actions" target="_blank" rel="noopener">
+        <img src="https://github.com/ehsanace86/CypherMessenger/actions/workflows/build.yml/badge.svg" alt="build" /></a>
+    </p>
+
+    <h2>🏷️ تکنولوژی‌ها</h2>
+    <p>
+      <span class="pill">Kotlin</span><span class="pill">Jetpack Compose</span>
+      <span class="pill">Material 3</span><span class="pill">Room</span><span class="pill">OkHttp</span>
+      <span class="pill">WebSockets</span><span class="pill">AES-256-GCM</span>
+    </p>
+
+    <footer>
+      <p>CypherMessenger © 2026 Ehsan — MIT License · ساخته‌شده روی سرورهای گیت‌هاب (GitHub Pages)</p>
+    </footer>
+  </div>
+</body>
+</html>
